@@ -1,0 +1,44 @@
+h1{
+    margin: 2rem;
+   
+    background-color: crimson;
+    border: 8px dotted chartreuse;
+    
+
+    
+}
+button{
+    color: #04c5ab;
+    background-color: rgb(243, 109, 255);
+    padding-top: 30px;
+    padding-bottom : 30px;
+    
+}
+p{
+    color: rgb(150, 0, 150);
+}
+ol{
+    color: #f0850b;
+}
+ul{
+    color: crimson;
+}
+table{
+    color: #ce003e;
+    background-color: aqua;
+    background-color: rgb(18, 227, 255);
+}
+body{
+    background-color: #8bff80;
+}
+a{
+    border: #ce003e;
+}
+
+button{
+    box-shadow: 80px black;
+}
+img-style{
+    height: 150px;
+    width: 200px;
+} 
